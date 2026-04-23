@@ -1,0 +1,14 @@
+{
+  "Eletrônicos": [
+    {
+      "id": "001",
+      "itens": "Smartphone"
+    }
+  ],
+  "Livros": [
+    {
+      "id": "002",
+      "itens": "Smartphone e Livro"
+    }
+  ]
+}

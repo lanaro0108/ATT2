@@ -1,0 +1,14 @@
+{
+  "usuario": [
+    {
+      "nome": "Maria Silva",
+      "telefone": "19982643333"
+    }
+  ],
+  "vip": [
+    {
+      "nome": "Jorge Carneiro",
+      "telefone": "199999999"
+    }
+  ]
+}

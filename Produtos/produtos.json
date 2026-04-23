@@ -1,0 +1,14 @@
+{
+  "Eletrônicos": [
+    {
+      "produto": "Smartphone",
+      "preco": "R$ 1500,00"
+    }
+  ],
+  "Livros": [
+    {
+      "produto": "O Senhor dos Anéis",
+      "preco": "R$ 45,00"
+    }
+  ]
+}
